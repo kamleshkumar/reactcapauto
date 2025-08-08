@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.app",
+  "appName": "reactcapauto",
+  "webDir": "build",
+  "plugins": {
+    "@e-is/capacitor-bluetooth-serial": {
+      "enabled": true
+    }
+  }
+}
